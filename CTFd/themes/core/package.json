@@ -1,9 +1,6 @@
 {
   "name": "core-beta",
   "private": true,
-  "engines": {
-    "node": "23.x"
-  },
   "version": "0.0.1",
   "scripts": {
     "dev": "vite build --watch --mode=development",
